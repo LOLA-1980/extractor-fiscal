@@ -1,0 +1,21 @@
+# Entorno virtual
+venv/
+.env/
+
+# Variables de entorno
+.env
+*.env
+
+# Archivos Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Mac / Windows
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

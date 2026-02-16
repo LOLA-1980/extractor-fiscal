@@ -1,0 +1,4 @@
+Cliente: Juan Pérez
+Monto: 1,500 MXN
+Fecha: 14/02/2026
+Tipo: Factura
